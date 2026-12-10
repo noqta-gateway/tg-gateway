@@ -1,0 +1,11 @@
+{
+  "name": "tg-gateway",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "telegram": "^2.26.22"
+  }
+}
